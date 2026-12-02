@@ -16,7 +16,10 @@ import {
   mapUrgenciaParaGrafico,
 } from "@/lib/mappers/dashboard.mapper";
 import { hrefTicketsDashboard } from "@/lib/dashboard-ticket-link";
-import type { AgregacoesVolumeStatusUrgenciaDashboard, FiltrosDashboard } from "@/types/dashboard";
+import type {
+  AgregacoesVolumeStatusUrgenciaDashboard,
+  FiltrosDashboard,
+} from "@/types/dashboard";
 
 interface DashboardViewProps {
   dados: AgregacoesVolumeStatusUrgenciaDashboard;
@@ -103,7 +106,7 @@ function DashboardView({ dados, filtros }: DashboardViewProps) {
       <section className="pb-8">
         <ChartsCardContainer
           title="SLA Estimado vs. Tempo Real"
-          className="w-full 2xl:w-[50%]"
+          className="w-full"
         >
           <EstimatedReal
             data={mapSlaEstimadoVsRealParaGrafico(slaEstimadoVsReal)}
